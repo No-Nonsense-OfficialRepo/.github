@@ -10,8 +10,8 @@ Independent software development focused on LAN gaming, networking, and practica
 
 | Application | Status |
 |---|---|
-| NNLL — NoNonsense LAN Launcher | In Development |
-| NNVLA — NoNonsense Virtual LAN Adapter | In Development |
+| NNLL — NoNonsense LAN Launcher | Test Build Live |
+| NNVLA — NoNonsense Virtual LAN Adapter | Test Build Live |
 | NN BFBC2 Launcher | In Development |
 | NN BF3 Launcher | In Development |
 | NN Photo Sorter | In Development |
